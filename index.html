@@ -1,17 +1,45 @@
-<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-<title>sofikuw</title>
-<meta name="description" content="I'm an explorer and dedicated knowledge seeker -- no main quest, just interesting things.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sofikuw — no main quest, just interesting things</title>
+<meta name="description" content="Flutter apps, Android boot modules and one GitHub-as-storage hack. An explorer and dedicated knowledge seeker — no main quest, just interesting things.">
+<link rel="canonical" href="https://sofikuw.is-not-a.dev/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f7fcfc">
+<meta name="color-scheme" content="light">
 
-<link rel="preconnect" href="https://fonts.googleapis.com/">
-<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&display=swap">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="sofikuw">
+<meta property="og:url" content="https://sofikuw.is-not-a.dev/">
+<meta property="og:title" content="sofikuw — no main quest, just interesting things">
+<meta property="og:description" content="Flutter apps, Android boot modules and one GitHub-as-storage hack. Explorer, knowledge seeker, serial side-quester.">
+<meta property="og:image" content="https://sofikuw.is-not-a.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="sofikuw — no main quest, just interesting things">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="sofikuw — no main quest, just interesting things">
+<meta name="twitter:description" content="Flutter apps, Android boot modules and one GitHub-as-storage hack.">
+<meta name="twitter:image" content="https://sofikuw.is-not-a.dev/og.png">
+
+<link rel="preload" href="/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"sofikuw","alternateName":"Sofikkk","url":"https://sofikuw.is-not-a.dev/","email":"hello@sofikuw.is-not-a.dev","sameAs":["https://github.com/sofikuw","https://www.instagram.com/sofikuw","https://www.facebook.com/sofikuw"],"knowsAbout":["Flutter","Dart","Android","Linux kernel","Shell","GitHub Actions"]}
+</script>
 
 <style>
+@font-face { font-family: "DM Sans"; src: url("/fonts/dm-sans.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("/fonts/instrument-serif.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("/fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Space Mono"; src: url("/fonts/space-mono.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+
 :root { --ink: #16333b; --cyan: #127b85; --line: #c9e0e1; --paper: #f7fcfc; --soft: #e9f5f4; --amber: #e5ad57; --muted: #607c80; }
 
 * { box-sizing: border-box; }
@@ -150,6 +178,28 @@ body { margin: 0; }
 
 .gp-body-copy p { margin: 0px 0px 18px; }
 
+/* ── side quests (inside the dark band) ────────────────────── */
+.gp-quest-work { margin-top: 46px; padding-top: 36px; border-top: 1px solid rgb(57, 97, 105); }
+
+.gp-quest-work h3 { margin: 0px; font-size: clamp(22px, 2.3vw, 26px); line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; }
+
+
+.gp-work-list { margin-top: 22px; border-top: 1px solid rgb(57, 97, 105); }
+
+.gp-work-row { display: grid; grid-template-columns: 210px 1fr 20px; gap: 28px; align-items: baseline; padding: 19px 0px; border-bottom: 1px solid rgb(57, 97, 105); text-decoration: none; color: rgb(228, 245, 243); transition: padding-left 0.25s ease; }
+
+.gp-work-row:hover, .gp-work-row:focus-visible { padding-left: 8px; }
+
+.gp-work-name { font-size: 20px; font-weight: 600; letter-spacing: -0.03em; transition: color 0.2s; }
+
+.gp-work-row:hover .gp-work-name, .gp-work-row:focus-visible .gp-work-name { color: rgb(150, 226, 224); }
+
+.gp-work-desc { color: rgb(167, 196, 195); font-size: 14.5px; line-height: 1.5; }
+
+.gp-work-arrow { justify-self: end; color: var(--amber); font: 12px "Space Mono"; }
+
+#about, #now, #work, #contact { scroll-margin-top: 24px; }
+
 .gp-focus-band { background: rgb(21, 59, 67); background: linear-gradient(120deg, #15333f, #17424c, #123441); background-size: 220% 220%; color: rgb(228, 245, 243); padding: 78px max(30px, 50% - 560px) 85px; animation: gp-drift 14s ease-in-out infinite; }
 
 .gp-focus-band .gp-section-label { color: rgb(116, 198, 196); }
@@ -262,15 +312,20 @@ body { margin: 0; }
 
 .gp-reveal.gp-visible .gp-section-label span:first-child { transform: scale(1); opacity: 1; }
 
-.gp-copy-grid > *, .gp-focus-content > *, .gp-footer-heading > * { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.gp-copy-grid > *, .gp-focus-content > *, .gp-footer-heading > *, .gp-work-row { opacity: 0; transform: translateY(14px); transition: opacity 0.6s ease, transform 0.6s ease; }
 
-.gp-reveal.gp-visible .gp-copy-grid > *, .gp-reveal.gp-visible .gp-focus-content > *, .gp-reveal.gp-visible .gp-footer-heading > * { opacity: 1; transform: none; }
+.gp-reveal.gp-visible .gp-copy-grid > *, .gp-reveal.gp-visible .gp-focus-content > *, .gp-reveal.gp-visible .gp-footer-heading > *, .gp-reveal.gp-visible .gp-work-row { opacity: 1; transform: none; }
 
 .gp-copy-grid > *:nth-child(1), .gp-focus-content > *:nth-child(1), .gp-footer-heading > *:nth-child(1) { transition-delay: 0.1s; }
 
 .gp-copy-grid > *:nth-child(2), .gp-focus-content > *:nth-child(2), .gp-footer-heading > *:nth-child(2) { transition-delay: 0.22s; }
 
 .gp-focus-content > *:nth-child(3) { transition-delay: 0.34s; }
+
+.gp-work-row:nth-child(1) { transition-delay: 0.1s; }
+.gp-work-row:nth-child(2) { transition-delay: 0.17s; }
+.gp-work-row:nth-child(3) { transition-delay: 0.24s; }
+.gp-work-row:nth-child(4) { transition-delay: 0.31s; }
 
 .gp-body-copy p { opacity: 0; transform: translateY(10px); transition: opacity 0.55s ease, transform 0.55s ease; }
 
@@ -308,7 +363,7 @@ body { margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   .gp-cursor { animation: none; opacity: 1; }
-  .gp-reveal, .gp-ascii-card, .gp-topbar, .gp-hero-copy .gp-kicker, .gp-hero-copy h1, .gp-hero-copy .gp-intro, .gp-hero-copy .gp-button, .gp-copy-grid > *, .gp-focus-content > *, .gp-footer-heading > *, .gp-footer-links a, .gp-reveal .gp-section-label span:first-child, .gp-body-copy p, .gp-button::before, .gp-progress, .gp-focus-band, .gp-layer-outer, .gp-layer-middle, .gp-layer-inner { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; background-position: 0% 50% !important; }
+  .gp-reveal, .gp-ascii-card, .gp-topbar, .gp-hero-copy .gp-kicker, .gp-hero-copy h1, .gp-hero-copy .gp-intro, .gp-hero-copy .gp-button, .gp-copy-grid > *, .gp-focus-content > *, .gp-footer-heading > *, .gp-footer-links a, .gp-reveal .gp-section-label span:first-child, .gp-body-copy p, .gp-button::before, .gp-progress, .gp-focus-band, .gp-layer-outer, .gp-layer-middle, .gp-layer-inner, .gp-work-row { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; background-position: 0% 50% !important; }
   html { scroll-behavior: auto; }
 }
 
@@ -324,6 +379,12 @@ body { margin: 0; }
   .gp-copy-grid { grid-template-columns: 1fr; gap: 38px; padding-top: 42px; }
   .gp-copy-grid h2, .gp-focus-content h2, .gp-footer h2 { font-size: 48px; }
   .gp-body-copy { font-size: 14px; }
+  .gp-quest-work { margin-top: 36px; padding-top: 28px; }
+  .gp-quest-work h3 { font-size: 22px; }
+  .gp-work-row { grid-template-columns: 1fr 20px; gap: 6px 16px; padding: 18px 0px; }
+  .gp-work-name { grid-column: 1; }
+  .gp-work-desc { grid-column: 1; grid-row: 2; font-size: 14px; }
+  .gp-work-arrow { grid-column: 2; grid-row: 1; }
   .gp-focus-band { padding: 65px 20px 72px; }
   .gp-focus-content { padding: 42px 0px 0px; }
   .gp-footer { display: block; padding: 65px 20px 20px; }
@@ -336,13 +397,13 @@ body { margin: 0; }
 <body>
 <main class="gp-page">
   <div class="gp-progress" aria-hidden="true"></div>
-  <div class="gp-noise"></div>
+  <div class="gp-noise" aria-hidden="true"></div>
 
   <header class="gp-topbar">
     <a class="gp-wordmark" href="https://github.com/sofikuw" target="_blank" rel="noreferrer"><span class="gp-prompt">~/</span>sofikuw</a>
     <nav aria-label="Primary navigation">
       <a href="#about" data-nav="about">about</a>
-      <a href="#focus" data-nav="focus">what's up</a>
+      <a href="#now" data-nav="now">work</a>
       <a href="#contact" data-nav="contact">contact</a>
     </nav>
     <a class="gp-github" href="https://github.com/sofikuw" target="_blank" rel="noreferrer">github ↗</a>
@@ -351,13 +412,13 @@ body { margin: 0; }
   <section class="gp-hero">
     <div class="gp-hero-copy">
       <p class="gp-kicker">[ github profile / sofikkk ]</p>
-      <h1>Hi there,<br><em id="gp-typed">I'm Sofikkk.</em><span class="gp-cursor">_</span></h1>
+      <h1>Hi there,<br><em>I'm Sofikkk.</em><span class="gp-cursor">_</span></h1>
       <p class="gp-intro">Just me. An explorer and dedicated knowledge seeker, always chasing the next fascinating idea.</p>
-      <a class="gp-button" href="https://github.com/sofikuw" target="_blank" rel="noreferrer">visit github <span>↗</span></a>
+      <a class="gp-button" href="#work">see the side quests <span>↓</span></a>
     </div>
-    <div class="gp-ascii-card" aria-label="ASCII art showing the Sofikuw profile">
+    <div class="gp-ascii-card" aria-hidden="true">
       <div class="gp-card-top"><span>README.md</span><span>public</span></div>
-      
+
       <div class="gp-ascii-stage">
         <!-- Layer 0: Outer Ring (Clockwise) -->
         <pre class="gp-layer-outer">
@@ -375,7 +436,6 @@ body { margin: 0; }
 
         <!-- Layer 1: Middle Ring (Counter-Clockwise) -->
         <pre class="gp-layer-middle">
-<span class="gp-ascii-line">                         </span>
 <span class="gp-ascii-line">        .-------.        </span>
 <span class="gp-ascii-line">       /         \       </span>
 <span class="gp-ascii-line">      /           \      </span>
@@ -384,36 +444,19 @@ body { margin: 0; }
 <span class="gp-ascii-line">     |             |     </span>
 <span class="gp-ascii-line">      \           /      </span>
 <span class="gp-ascii-line">       \         /       </span>
-<span class="gp-ascii-line">        '-------'        </span>
-<span class="gp-ascii-line">                         </span></pre>
+<span class="gp-ascii-line">        '-------'        </span></pre>
 
         <!-- Layer 2: Inner Ring around ? (Clockwise) -->
         <pre class="gp-layer-inner">
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
 <span class="gp-ascii-line">          .---.          </span>
 <span class="gp-ascii-line">         /     \         </span>
 <span class="gp-ascii-line">        |       |        </span>
 <span class="gp-ascii-line">         \     /         </span>
-<span class="gp-ascii-line">          '---'          </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span></pre>
+<span class="gp-ascii-line">          '---'          </span></pre>
 
         <!-- Layer 3: Static Center ? -->
         <pre class="gp-layer-center">
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">            ?            </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span>
-<span class="gp-ascii-line">                         </span></pre>
+<span class="gp-ascii-line">            ?            </span></pre>
       </div>
 
       <div class="gp-ascii-caption">no main quest.<br>just interesting things.</div>
@@ -431,12 +474,37 @@ body { margin: 0; }
     </div>
   </section>
 
-  <section id="focus" class="gp-focus-band gp-reveal">
+  <section id="now" class="gp-focus-band gp-reveal">
     <div class="gp-section-label"><span>02</span><span>what i'm up to</span></div>
     <div class="gp-focus-content">
       <h2>Always running<br><em>a side quest.</em></h2>
       <p>Or three. If you stumble across something worth sharing, my inbox is open.</p>
       <a class="gp-inline-link" href="https://github.com/sofikuw?tab=repositories" target="_blank" rel="noreferrer">browse repositories <span>↗</span></a>
+      <div id="work" class="gp-quest-work">
+        <h3>Side quests.</h3>
+        <div class="gp-work-list">
+      <a class="gp-work-row" href="https://sofikuw.is-not-a.dev/Reve/" target="_blank" rel="noreferrer">
+        <span class="gp-work-name">Reve</span>
+        <span class="gp-work-desc">A file manager that treats a GitHub repo as a disk.</span>
+        <span class="gp-work-arrow">↗</span>
+      </a>
+      <a class="gp-work-row" href="https://github.com/sofikuw/anImestream/releases" target="_blank" rel="noreferrer">
+        <span class="gp-work-name">anImestream</span>
+        <span class="gp-work-desc">A fork of an anime streaming client that I release myself.</span>
+        <span class="gp-work-arrow">↗</span>
+      </a>
+      <a class="gp-work-row" href="https://github.com/sofikuw/Apex-Cleaner" target="_blank" rel="noreferrer">
+        <span class="gp-work-name">Apex-Cleaner</span>
+        <span class="gp-work-desc">A bootloop guard for Android's APEX partition.</span>
+        <span class="gp-work-arrow">↗</span>
+      </a>
+      <a class="gp-work-row" href="https://github.com/sofikuw/MOSS" target="_blank" rel="noreferrer">
+        <span class="gp-work-name">MOSS</span>
+        <span class="gp-work-desc">Swap the Samsung boot splash with a flashable ZIP.</span>
+        <span class="gp-work-arrow">↗</span>
+      </a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -465,28 +533,6 @@ body { margin: 0; }
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   var targets = document.querySelectorAll('.gp-reveal');
-  var animateCounter = function (el) {
-    if (reduceMotion || !el) return;
-    var target = el.textContent.trim();
-    var digits = target.length;
-    var end = parseInt(target, 10);
-    if (isNaN(end)) return;
-    var current = 0;
-    var steps = Math.min(end, 6) || 1;
-    var stepTime = 320 / steps;
-    var tick = function () {
-      current++;
-      if (current >= end) {
-        el.textContent = target;
-        return;
-      }
-      el.textContent = String(current).padStart(digits, '0');
-      setTimeout(tick, stepTime);
-    };
-    el.textContent = String(0).padStart(digits, '0');
-    setTimeout(tick, stepTime);
-  };
-
   if (!('IntersectionObserver' in window) || !targets.length) {
     targets.forEach(function (t) { t.classList.add('gp-visible'); });
   } else {
@@ -494,8 +540,6 @@ body { margin: 0; }
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
           entry.target.classList.add('gp-visible');
-          var numEl = entry.target.querySelector('.gp-section-label span:first-child');
-          animateCounter(numEl);
           observer.unobserve(entry.target);
         }
       });
@@ -536,42 +580,31 @@ body { margin: 0; }
     });
   }
 
-  var typed = document.getElementById('gp-typed');
-  if (typed) {
-    if (reduceMotion) {
-      // leave full text as-is
-    } else {
-      var full = typed.textContent;
-      typed.textContent = '';
-      setTimeout(function () {
-        var i = 0;
-        (function step() {
-          typed.textContent = full.slice(0, i + 1);
-          i++;
-          if (i < full.length) setTimeout(step, 55);
-        })();
-      }, 900);
-    }
-  }
-
   var navLinks = document.querySelectorAll('.gp-topbar nav a[data-nav]');
   var navSections = [];
   navLinks.forEach(function (link) {
     var sec = document.getElementById(link.getAttribute('data-nav'));
     if (sec) navSections.push({ link: link, section: sec });
   });
-  if (navSections.length && 'IntersectionObserver' in window) {
-    var navObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        var match = navSections.find(function (n) { return n.section === entry.target; });
-        if (!match) return;
-        if (entry.isIntersecting) {
-          navLinks.forEach(function (l) { l.classList.remove('gp-active'); });
-          match.link.classList.add('gp-active');
-        }
+  if (navSections.length) {
+    var syncNav = function () {
+      var mid = window.innerHeight / 2;
+      var best = null;
+      navSections.forEach(function (n) {
+        var r = n.section.getBoundingClientRect();
+        if (r.top <= mid && r.bottom > mid) best = n;
       });
-    }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
-    navSections.forEach(function (n) { navObserver.observe(n.section); });
+      if (!best) return;
+      navLinks.forEach(function (l) { l.classList.remove('gp-active'); });
+      best.link.classList.add('gp-active');
+    };
+    var navTick = false;
+    window.addEventListener('scroll', function () {
+      if (navTick) return;
+      navTick = true;
+      window.requestAnimationFrame(function () { syncNav(); navTick = false; });
+    }, { passive: true });
+    syncNav();
   }
 
   var magneticBtn = document.querySelector('.gp-hero .gp-button');
