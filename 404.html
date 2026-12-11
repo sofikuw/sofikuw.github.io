@@ -6,42 +6,61 @@
 <title>404 — sofikuw</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0b0d0f">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#f2f0ea">
+<meta name="color-scheme" content="light">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 
-<div class="bg" aria-hidden="true">
-  <img src="/assets/crow-city-1800.jpg"
-       srcset="/assets/crow-city-900.jpg 900w, /assets/crow-city-1800.jpg 1800w"
-       sizes="100vw" alt="" decoding="async">
-</div>
-<div class="veil" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
 
-<div class="shell">
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs>
+    <path id="qpath" fill="currentColor" d="M250 191Q234 193 227.0 204.5Q220 216 220 228Q220 230 220.5 236.0Q221 242 223 250Q223 256 229.0 269.0Q235 282 242 300Q253 320 276.0 345.0Q299 370 315 382Q324 389 328.0 391.5Q332 394 332 394Q332 398 346.0 409.5Q360 421 370 425Q370 425 383.0 434.0Q396 443 403 450Q426 473 437.0 492.5Q448 512 454.0 537.0Q460 562 467 599Q468 634 467.5 646.5Q467 659 455 668Q434 679 403.5 670.5Q373 662 344.5 638.5Q316 615 301 581Q295 564 294.5 558.0Q294 552 297 542Q297 534 299.5 527.0Q302 520 302 515Q298 514 287.5 514.0Q277 514 266.0 515.0Q255 516 248 519Q248 519 244.0 525.0Q240 531 238 535Q232 543 232.5 550.5Q233 558 233 573Q240 593 252.0 616.5Q264 640 283.0 661.0Q302 682 327 695Q348 704 362.5 711.5Q377 719 377 719Q377 719 384.5 719.5Q392 720 410 722Q416 721 423.5 722.0Q431 723 431 718Q434 718 443.0 718.0Q452 718 460 718Q472 715 485.0 708.5Q498 702 509.5 694.5Q521 687 528 679Q535 657 534.0 624.5Q533 592 524.0 556.0Q515 520 500.5 487.5Q486 455 466 433Q460 427 444.0 413.0Q428 399 410.5 382.5Q393 366 382 354Q348 335 322.0 297.0Q296 259 283 223Q272 199 268.0 195.0Q264 191 250 191ZM222 10Q203 3 190.5 3.5Q178 4 163 15Q144 33 150.5 51.5Q157 70 183 88Q201 99 209.5 100.0Q218 101 236 93Q266 74 262.5 51.0Q259 28 222 10Z" transform="translate(-148.843 722.167) scale(1 -1)"/>
+  </defs>
+</svg>
 
-  <header class="top">
-    <a class="user" href="/">sofikuw</a>
-  </header>
+<div class="page">
 
-  <main class="identity">
-    <div class="nameblock">
-      <h1 class="name">Dead end<span class="cursor" aria-hidden="true">_</span></h1>
-      <p class="role">Error 404</p>
+  <header class="topbar">
+    <div class="brand">
+      <a class="wordmark" href="/" aria-label="sofikuw, home">sofikuw<span class="wordmark-dot" aria-hidden="true">.</span></a>
+      <p class="tagline mono">small tools, big curiosity</p>
     </div>
 
-    <p class="bio">
-      This page doesn't exist. The map continues somewhere else.
-    </p>
+    <nav class="nav" aria-label="Primary">
+      <a href="/#work">work</a>
+      <a href="/#links">links</a>
+      <a href="mailto:hello@sofikuw.is-not-a.dev">contact</a>
+    </nav>
+  </header>
 
-    <p class="meta"><a class="back" href="/">Back to the beginning</a></p>
+  <main class="hero" id="main">
+
+    <div class="mark-scene">
+      <div class="mark mark--compact" id="mark" role="img" aria-label="A floating, glitching question mark">
+        <svg class="mark-svg mark-base" viewBox="0 0 385.3 718.7" aria-hidden="true"><use href="#qpath"/></svg>
+        <svg class="mark-svg mark-ghost mark-ghost--sand" viewBox="0 0 385.3 718.7" aria-hidden="true"><use href="#qpath"/></svg>
+        <svg class="mark-svg mark-ghost mark-ghost--ink" viewBox="0 0 385.3 718.7" aria-hidden="true"><use href="#qpath"/></svg>
+        <span class="mark-corrupt" id="corrupt" aria-hidden="true"></span>
+      </div>
+      <span class="mark-shadow" aria-hidden="true"></span>
+    </div>
+
+    <div class="notfound">
+      <p class="notfound-code mono">Error 404</p>
+      <ul class="bio" aria-label="Page not found">
+        <li>This page doesn't exist.</li>
+        <li>The link may be old, or the page moved.</li>
+      </ul>
+      <a class="backlink" href="/">Back to the beginning <span aria-hidden="true">&rarr;</span></a>
+    </div>
+
   </main>
-
-  <footer class="foot">
-    <p class="foot-note">no main quest, just interesting things</p>
-  </footer>
 
 </div>
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
